@@ -1,0 +1,26 @@
+
+/* ESTILOS GENERALES */
+body {
+    margin: 0;
+}
+
+/* IMAGENES DEL CARRUSEL */
+.portada {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    background-color: #333333;
+}
+
+/* IMAGENES DE SERVICIOS Y BICICLETAS */
+.foto-servicio {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #333333;
+}
+
+/* PIE DE PAGINA */
+footer {
+    font-size: 14px;
+}
